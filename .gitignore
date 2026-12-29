@@ -1,0 +1,23 @@
+# Every artefact of a real campaign stays on the operator's machine.
+local/
+runs/
+private/
+.venv/
+.env*
+*client_secret*
+*credentials*.json
+*token*.json
+*.sqlite*
+*.db*
+*.log
+*.eml
+*.mbox
+*.csv
+*.jsonl
+*.pem
+*.key
+*.p12
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
